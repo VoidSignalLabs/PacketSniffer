@@ -1,2 +1,6 @@
 src/packetsniffer
 src/data.txt
+sniffer
+compile_commands.json
+.cache/
+src/*.o
